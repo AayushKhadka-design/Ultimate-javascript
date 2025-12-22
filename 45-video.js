@@ -1,0 +1,7 @@
+let   selectors = document.getElementById("first")
+console.log(selectors.className)
+console.log(selectors.classList)
+// selectors.classList.remove("yellow")
+selectors.classList.add("harry")
+selectors.classList.toggle("red")
+console.log(selectors.classList.contains("yellow"))

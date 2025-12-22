@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        .main{
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items:center ;
+
+            
+        }
+        .container{
+            height: 70vh;
+            width: 70vw;
+            background-color: red;
+          display: flex;
+          justify-content: space-around;
+          align-items: cenetr;
+          
+        }
+        .rock_pic,.paper_pic,.scissor_pic{
+            /* aspect-ratio: 6/4; */
+            height: 120px;
+            width: 120px;
+            object-fit:cover;
+          
+        }
+        .rock,.paper,.scissors{
+             height: 120px;
+            width: 120px;
+             
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="container">
+              <button class="rock">
+    <img class="rock_pic" src="rock.png" alt="rock">                
+    </button>
+    <button class="paper">
+        <img class="paper_pic" src="paper.png" alt="paper">
+    </button>
+    <button class="scissors">
+        <img class= "scissors_pic" src="scissors.png" alt="scissors">
+    </button>
+        </div>
+        
+    </div>
+  
+    <script src="30-exercise.js">
+        
+
+    </script>
+</body>
+</html>
