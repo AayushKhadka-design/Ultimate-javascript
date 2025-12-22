@@ -1,0 +1,1 @@
+console.log("The tutorial is completed");
